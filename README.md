@@ -1,5 +1,11 @@
 # 253_ConnectionDb
 
+## Screenshot
+
+Hasil `GET http://localhost:3000/`:
+
+![Hasil GET Biodata](screenshots/get-biodata.png)
+
 Express.js application that connects to a PostgreSQL database using `pg` and provides a `GET /` endpoint to retrieve rows from the `biodata` table in the `mahasiswa` database.
 
 ## Database Setup
@@ -52,9 +58,3 @@ VALUES ('Sazzad', '20240140253', 'B');
    ```
 
 4. Open `http://localhost:3000/` in your browser or Postman.
-
-## Screenshot
-
-Hasil `GET http://localhost:3000/`:
-
-![Hasil GET Biodata](screenshots/get-biodata.png)
