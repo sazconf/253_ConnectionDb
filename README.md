@@ -4,7 +4,9 @@
 
 Hasil `GET http://localhost:3000/`:
 
-![Hasil GET Biodata](screenshots/get-biodata.png)
+![Hasil GET Biodata]
+<img width="951" height="1018" alt="image" src="https://github.com/user-attachments/assets/db0935c9-6837-49f5-bc83-4f57ac7801ef" />
+
 
 Express.js application that connects to a PostgreSQL database using `pg` and provides a `GET /` endpoint to retrieve rows from the `biodata` table in the `mahasiswa` database.
 
